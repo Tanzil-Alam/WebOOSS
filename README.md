@@ -1,1 +1,13 @@
 # WebOOSS
+I have built a WebOS that runs in Website. It has 3 built in apps, They are the Notepad, Calculator, Search. Its a simple project. Anyone can use  this by clicking in the logo. It uses Html, Css and Js. The design is so simple, It also has clock and Date. It uses a background image too. The app.html's are the apps, i created in other html. the window plays this html's.
+
+1, have a Calculator which is really works
+2, great window style and its header
+3, have a google search option
+4, instead just one wallpaper, i used a api key to fetch new wallpaper every time.
+5, unique color and design of quick notes.
+6, made every css, js, html files separated from each other. it helps to solve erros more fast and easily
+
+for watching the demo, go to - https://tanzil-alam.github.io/WebOOSS/
+
+# Here is some Images
