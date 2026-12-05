@@ -10,13 +10,22 @@ I tried to make a OS in a browser. I wanted to make it look like windows, or lik
 # My problems and strugles
 For making the the window and drag it, was hard for me. but after so research about javascript, I did it.
 
+# Features
+
+
 1, have a Calculator which is really works
+
 2, great window style and its header
+
 3, have a google search option
+
 4, instead just one wallpaper, i used a api key to fetch new wallpaper every time.
+
 5, unique color and design of quick notes.
+
 6, made every css, js, html files separated from each other. it helps to solve erros more fast and easily
 
+# Demo
 for watching the demo, go to - https://tanzil-alam.github.io/WebOOSS/
 
 # Here is some Images
