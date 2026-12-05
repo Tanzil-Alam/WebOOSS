@@ -1,6 +1,15 @@
 # WebOOSS
 I have built a WebOS that runs in Website. It has 3 built in apps, They are the Notepad, Calculator, Search. Its a simple project. Anyone can use  this by clicking in the logo. It uses Html, Css and Js. The design is so simple, It also has clock and Date. It uses a background image too. The app.html's are the apps, i created in other html. the window plays this html's.
 
+# Ai Use
+There is a little bit AI use in javascript, but its not much. I just used for learning new functions in javascript, no Ai code.
+
+# My Idea
+I tried to make a OS in a browser. I wanted to make it look like windows, or like other systems. So people can get experience of new OS's and it will be so easy.
+
+# My problems and strugles
+For making the the window and drag it, was hard for me. but after so research about javascript, I did it.
+
 1, have a Calculator which is really works
 2, great window style and its header
 3, have a google search option
