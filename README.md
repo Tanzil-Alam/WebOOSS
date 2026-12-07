@@ -7,6 +7,8 @@ There is a little bit AI use in javascript, but its not much. I just used for le
 # My Idea
 I tried to make a OS in a browser. I wanted to make it look like windows, or like other systems. So people can get experience of new OS's and it will be so easy.
 
+# Setup
+Hi, Wanna update it? Its free. Just download the zip, Extract it all. Then Just Open it in your editor, Maybe VS-Code? Or anything you use to code in Html. Open The folder, and do whatever you want. You can add more apps, add more features and so on....
 # My problems and strugles
 For making the the window and drag it, was hard for me. but after so research about javascript, I did it.
 
